@@ -228,25 +228,25 @@ Measure branch productivity and operational efficiency.
 # 📷 Dashboard & Data Model Preview
 
 ### Data Model
-![Data Model](screenshots/ss_model_view.png)
+![Data Model](screenshots/ss_model_view.PNG)
 
 ### Deposits vs Targets Dashboard
 - Deposit Achievement Tracking
 - Product-wise Deposit Analysis
 - Geographic Deposit Distribution
-![Deposits Dashboard](screenshots/ss_page_1.png)
+![Deposits Dashboard](screenshots/ss_page_1.PNG)
 
 ### Loan Portfolio Dashboard
 - Loan Book Monitoring
 - EMI Collection Analysis
 - Loan Exposure Mapping
-![Loan Dashboard](screenshots/ss_page_2.png)
+![Loan Dashboard](screenshots/ss_page_2.PNG)
 
 ### Branch Performance Dashboard
 - Branch Scorecards
 - Transaction Analytics
 - Regional Performance Monitoring
-![Branch Dashboard](screenshots/ss_page_3.png)
+![Branch Dashboard](screenshots/ss_page_3.PNG)
 
 ---
 
